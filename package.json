@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "lint-staged": "17.6.3",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "simple-git-hooks": "2.14.0"
   }
 }

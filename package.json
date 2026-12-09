@@ -18,7 +18,7 @@
     "*": "prettier --write --ignore-unknown"
   },
   "devDependencies": {
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.0",
     "prettier": "3.10.2",
     "simple-git-hooks": "2.14.0"
   }
